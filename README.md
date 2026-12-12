@@ -6,7 +6,7 @@
 This repository accompanies the Week 4 Final Capstone Report evaluating historical semiconductor milestones (1947–2025), contemporary 2026 hardware inflections (2 nm GAAFET/BSPDN, HBM4, Co-Packaged Optics, 300 mm SiC/GaN, RISC-V), and a ten-year strategic forecast (2026–2035).
 
 ## Repository Contents
-* **`WEEK4_EVALUA...docx`** — Complete 34.0-hour capstone report featuring 4 high-resolution 300-DPI charts, 12 analytical tables, and 12 industry references.
+* **Week4_Evaluation_Future_Trends_Electronic_Hardware.docx** — Complete 34.0-hour capstone report featuring 4 high-resolution 300-DPI charts, 12 analytical tables, and 12 industry references.
 * **`hardware_trends_2026_2035_model.py`** — Reproducible Python 3 script implementing the three quantitative models in Sections 5 and 7:
   1. **Model A:** Bear (`$1.93T`), Base (`$2.65T`), and Bull (`$3.44T`) global semiconductor revenue trajectories (2026–2030).
   2. **Model B:** Circular-wafer geometric Die-Per-Wafer (DPW) and unit cost scaling across 150 mm, 200 mm, and 300 mm Wide-Bandgap (SiC/GaN) wafers (`2.36×` die multiplier, `-33.2%` cost per good die).
